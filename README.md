@@ -1,8 +1,8 @@
 <!--  Hi there 👋-->
 # Ali Alabiad
-**`Computer Engineering Undergrad @ UCSD`**
+**`Machine Learning and Data Science @ UCSD`**
 
-#### Hello! I am a third-year Computer Engineering Student at UCSD. While this GitHub profile is here to showcase my expertise and projects, it also documents my progress as I slowly get a better grasp of my interests while also enjoying the process. 
+#### Hello! I am a graduate student and researcher at UCSD specializing in Machine Learning and Data Science. In June 2025, I graduated from UCSD with a bachelors in Computer Engineering Student and a minor in Mathematics. While this GitHub profile is here to showcase my expertise and projects, it also documents my progress as I slowly get a better grasp of my interests while also enjoying the process. 
 ---
 ### Languages & Tools
 
